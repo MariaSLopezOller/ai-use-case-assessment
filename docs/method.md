@@ -24,7 +24,7 @@ Feasibility only separates quick wins from later; elsewhere it sets the order in
 
 ## Dates that matter (checked 12 December 2026)
 
-- Prohibited practices (art. 5) and AI literacy (art. 4): since 2 February 2025.
+- Prohibited practices (art. 5) and AI literacy (art. 4): since 2 February 2025. The Digital Omnibus rewrote art. 4: providers and deployers take measures to support AI literacy, with no guaranteed level per person.
 - Transparency duties (art. 50): since 2 August 2026.
 - High-risk systems in Annex III: from 2 December 2027, after the Digital Omnibus (Regulation (EU) 2026/1744).
 - High-risk systems in products under Annex I: from 2 August 2028.

@@ -66,7 +66,7 @@ Quadrants: value 4-5 with risk 1-3 is *build now*; value 4-5 with risk 4-5 is *g
 ## Limits
 
 - The scores are my judgement on generic versions of each use case. A real assessment scores the specific system, its data and its users.
-- Legal references marked [check] in `docs/ai-act-map.md` are being verified against the official text.
+- Legal references were checked in December 2026. Laws and guidance change: check the current text before relying on them.
 
 ## Licence
 
