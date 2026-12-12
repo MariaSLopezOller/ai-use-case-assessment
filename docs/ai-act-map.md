@@ -8,7 +8,7 @@ Every case: measures to support AI literacy of the staff who use it (art. 4, as 
 |---|---|---|---|---|
 | 1 | Churn prediction | Minimal | GDPR art. 21(2), arts. 13-14 | Profiling in the privacy notice; marketing opt-out; fairness check of offers |
 | 2 | B2B lead scoring | Minimal | GDPR art. 6(1)(f) | Legitimate interest assessment; explained scores |
-| 3 | LLM customer service chatbot | Limited, art. 50(1) (provider duty: the company that builds it) | Liability for what the bot says (Moffatt v. Air Canada, 2024 BCCRT 149, Canada); GDPR | AI disclosure; grounded answers; hallucination test set; human handoff; logs |
+| 3 | LLM customer service chatbot | Limited, art. 50(1) (provider duty: the company that builds it) | Liability for what the bot says (Moffatt v. Air Canada, 2024 BCCRT 149, Canada); Spain, Ley 10/2025 from 28 Dec 2026: a person on request at any point, 95% answered in under 3 minutes, yearly audit; GDPR | AI disclosure; grounded answers; test set signed off by legal; human handoff; time to a person; verified resolution next to containment; loop detection across channels; logs |
 | 4 | Marketing mix model | Minimal, may be outside art. 3(1) | — | Documented assumptions; lift-test validation |
 | 5 | CV screening | High, Annex III 4(a), from 2 Dec 2027 | GDPR arts. 22 and 35 | Human oversight art. 26(2); logs ≥ 6 months art. 26(6); inform workers' reps art. 26(7) and candidates art. 26(11); explanation art. 86; DPIA; bias tests |
 | 6 | Dynamic pricing in travel | Minimal | Consumer Rights Directive art. 6(1)(ea), added by Directive 2019/2161; UCPD; GDPR | Split demand vs personalised pricing; disclosure; price guardrails |
